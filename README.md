@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi, I'm Sashangi Piyumika 👋
 
-<!--
-**sashangisooriyabandara20020621-cpu/sashangisooriyabandara20020621-cpu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### IT Undergraduate | Aspiring Data Analyst
 
-Here are some ideas to get you started:
+Welcome to my GitHub Portfolio!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a final-year Bachelor of Applied Information Technology student from Sri Lanka. I am interested in Data Analytics, Data Visualization, and Software Development.
+
+## 🎓 Education
+- Bachelor of Applied Information Technology (Undergraduate)
+
+## 💻 Technical Skills
+
+- **Programming Languages:** Python, Java
+- **Database:** SQL
+- **Data Analytics:** Microsoft Excel, Power BI
+- **Web Technologies:** HTML, CSS, JavaScript
+
+## 🚀 My Projects
+
+- University Student Record System (Java)
+- DSA Assignment Projects
+
+## 🎯 Career Interests
+
+- Data Analyst
+- Software Developer
+- Business Intelligence Analyst
+
+## 🌱 Currently Learning
+
+- Python for Data Analysis
+- Data Visualization
+- SQL and Database Management
+- Power BI
+
+## 📫 Connect With Me
+
+- GitHub: [My GitHub Profile](https://github.com/sashangisooriyabandara20020621-cpu)
+
+---
+⭐ Thank you for visiting my portfolio!
