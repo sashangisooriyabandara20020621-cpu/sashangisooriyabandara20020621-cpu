@@ -40,3 +40,18 @@ I am a final-year Bachelor of Applied Information Technology student from Sri La
 
 ---
 ⭐ Thank you for visiting my portfolio!
+
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sashangisooriyabandara20020621-cpu&show_icons=true&theme=tokyonight)
+
+## 💻 Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sashangisooriyabandara20020621-cpu&layout=compact&theme=tokyonight)
+
+## 🌱 Goals
+
+- Improve my Data Analytics skills
+- Build real-world projects
+- Become a Professional Data Analyst
